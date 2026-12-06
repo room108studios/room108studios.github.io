@@ -13,4 +13,4 @@ Track your visits to all 351 cities and towns in Massachusetts.
 - [Support](massachusetts-explorer/support/)
 - [Privacy Policy](massachusetts-explorer/privacy/)
 
-Contact: [room108studios@gmail.com](mailto:room108studios@gmail.com)
+Contact: [support@room108studios.com](mailto:support@room108studios.com)

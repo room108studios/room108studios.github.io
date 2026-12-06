@@ -45,4 +45,4 @@ If this policy changes, the updated version will be posted at this address with 
 
 ## Contact
 
-Questions about this policy: [room108studios@gmail.com](mailto:room108studios@gmail.com)
+Questions about this policy: [support@room108studios.com](mailto:support@room108studios.com)

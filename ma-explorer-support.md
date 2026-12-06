@@ -41,4 +41,4 @@ No. Everything stays on your iPhone. See the [Privacy Policy](/massachusetts-exp
 
 ## Contact
 
-Found a problem or have a suggestion? Email [room108studios@gmail.com](mailto:room108studios@gmail.com). It helps to include your iPhone model and iOS version.
+Found a problem or have a suggestion? Email [support@room108studios.com](mailto:support@room108studios.com). It helps to include your iPhone model and iOS version.
